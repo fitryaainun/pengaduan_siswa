@@ -1,0 +1,35 @@
+id_pengaduan: 20
+id_petugas: 7
+tanggapan: tidak boleh seperti itu woy
+id_pengaduan: 23
+id_petugas: 7
+tanggapan: sudah kami tangani siswanya
+[2025-06-21 12:05:55] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 23 oleh petugas 7
+id_pengaduan: 23
+id_petugas: 7
+tanggapan: sudah kami tangani siswanya
+[2025-06-21 12:06:45] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 23 oleh petugas 7
+id_pengaduan: 23
+id_petugas: 7
+tanggapan: sudah kami tangani siswanya
+[2025-06-21 12:08:59] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 23 oleh petugas 7
+id_pengaduan: 98
+id_petugas: 7
+tanggapan: pembelajaran seperti yang anda inginkan akan segera diterapkan 
+[2025-06-22 19:48:08] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 98 oleh petugas 7
+id_pengaduan: 132
+id_petugas: 5
+tanggapan: isi pengaduan dengan benar
+[2025-07-08 12:19:46] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 132 oleh petugas 5
+id_pengaduan: 103
+id_petugas: 5
+tanggapan: Bangku yang rusak sudah digantikan
+[2025-07-09 19:23:49] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 103 oleh petugas 5
+id_pengaduan: 98
+id_petugas: 5
+tanggapan: Sudah dikirimkan surat panggilan oleh guru BK
+[2025-07-13 13:23:11] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 98 oleh petugas 5
+id_pengaduan: 149
+id_petugas: 5
+tanggapan: Telah dilaporkan ke teknisi sekolah dan proyektor sudah diperbaiki
+[2025-07-31 13:19:15] BERHASIL insert log: Mengedit tanggapan untuk pengaduan ID 149 oleh petugas 5
